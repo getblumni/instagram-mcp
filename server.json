@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.getblumni/instagram-mcp",
+  "title": "Blumni for Instagram",
+  "description": "Manage Instagram DMs, comment automations, campaigns, contacts and posts from your AI assistant",
+  "version": "1.0.2",
+  "websiteUrl": "https://blumni.com/product/mcp",
+  "repository": {
+    "url": "https://github.com/getblumni/instagram-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.blumni.com/mcp"
+    }
+  ]
+}
