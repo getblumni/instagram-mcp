@@ -97,14 +97,14 @@ Each tool takes an `action`, such as `list`, `create` or `publish`, and describe
 | :--- | :--- | :--- |
 | **Inbox and messages** | `conversations` `contacts` `conversion_links` | `send_message` `conversations_manage` `contacts_manage` `conversion_links_manage` |
 | **Audience** | `folders` `segments` `contact_properties` `get_contact_filter_types` | `folders_manage` `segments_manage` `contact_properties_manage` |
-| **Automations** | `scenarios` `scenario_folders` `executions` `get_trigger_types` `get_action_types` `search_templates` | `scenarios_manage` `scenario_folders_manage` `executions_manage` |
-| **Campaigns** | `campaigns` `campaign_folders` | `campaigns_manage` `campaign_folders_manage` |
+| **Automations** | `scenarios` `show_scenario` `scenario_folders` `executions` `get_trigger_types` `get_action_types` `search_templates` | `scenarios_manage` `scenario_folders_manage` `executions_manage` |
+| **Campaigns** | `campaigns` `show_campaign` `campaign_folders` | `campaigns_manage` `campaign_folders_manage` |
 | **Content** | `medias` `media_folders` `stories` `media_files` | `medias_manage` `media_folders_manage` `stories_manage` `media_files_manage` `create_media_file_from_attachment` |
 | **AI Agent** | `agent` | `agent_manage` `preview_agent_reply` |
 | **Instagram profile** | `settings` `icebreakers` `persistent_menu` | `settings_manage` `icebreakers_manage` `persistent_menu_manage` |
 | **Workspace** | `get_organization_info` `webhook_subscriptions` `batch_tasks` `search_product_knowledge` | `webhook_subscriptions_manage` |
 
-A few names worth knowing: a *scenario* is an automation, an *execution* is one run of it, and `medias` covers posts, Reels and carousels, including their comment-to-DM setup, and `media_folders` groups them. `preview_agent_reply` shows how the agent would answer without sending anything, and `create_media_file_from_attachment` uploads a file attached in ChatGPT. Publishing needs the Instagram publishing permission on the connected account.
+A few names worth knowing: a *scenario* is an automation, an *execution* is one run of it, and `medias` covers posts, Reels and carousels, including their comment-to-DM setup, and `media_folders` groups them. `preview_agent_reply` shows how the agent would answer without sending anything. In clients that support MCP Apps, `show_scenario`, `show_campaign`, `medias` preview and `preview_agent_reply` draw their result: the flow, the post as it looks on Instagram, or the DM conversation. `create_media_file_from_attachment` uploads a file attached in ChatGPT. Publishing needs the Instagram publishing permission on the connected account.
 
 ## Agencies
 
